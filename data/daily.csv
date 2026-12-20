@@ -12122,7 +12122,7 @@ date,package,version,unpacked_bytes,file_count,direct_deps,tree_size
 2026-12-20,@nestjs/core,12.7.3,960111,428,6,
 2026-12-20,@reduxjs/toolkit,2.16.0,7320679,179,6,7
 2026-12-20,@sveltejs/kit,3.5.3,1593687,249,9,
-2026-12-20,@swc/core,1.16.31,138883,14,2,
+2026-12-20,@swc/core,1.16.32,138883,14,2,
 2026-12-20,@tanstack/react-query,5.108.9,1838492,410,1,
 2026-12-20,@testing-library/react,16.3.3,339581,25,1,2
 2026-12-20,@trpc/server,11.37.2,1926542,262,0,
@@ -12181,7 +12181,7 @@ date,package,version,unpacked_bytes,file_count,direct_deps,tree_size
 2026-12-20,socket.io,4.8.4,1412281,32,6,21
 2026-12-20,solid-js,2.0.6,891515,45,3,
 2026-12-20,storybook,11.0.7,16216311,316,5,
-2026-12-20,svelte,5.62.0,3255462,400,14,
+2026-12-20,svelte,5.63.0,3278180,400,14,
 2026-12-20,tailwindcss,4.3.5,787200,34,0,1
 2026-12-20,terser,5.51.4,2355190,43,4,11
 2026-12-20,three,0.187.0,21030536,1277,0,1
