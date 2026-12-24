@@ -73,7 +73,7 @@ to have something to show. The first commit carried eight years of measurements.
 The daily job only extends the right-hand edge.
 
 <!-- generated:stats -->
-`18,644` releases measured across `83` packages, `2,121` with a resolved dependency graph. Last collected `2026-12-23`.
+`18,647` releases measured across `83` packages, `2,121` with a resolved dependency graph. Last collected `2026-12-24`.
 <!-- /generated:stats -->
 
 Dependency graphs are sampled at one release per package per quarter. Resolving
