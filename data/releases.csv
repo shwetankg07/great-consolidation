@@ -1049,6 +1049,7 @@ package,version,published,unpacked_bytes,file_count,direct_deps,tree_size
 @nestjs/core,12.7.4,2026-12-21,962444,428,6,
 @nestjs/core,12.7.5,2026-12-22,966968,424,6,
 @nestjs/core,12.7.6,2026-12-22,966968,424,6,
+@nestjs/core,12.8.0,2026-12-29,989536,426,6,
 @reduxjs/toolkit,1.0.3,2019-11-13,598924,31,6,12
 @reduxjs/toolkit,1.0.4,2019-11-13,599149,31,6,
 @reduxjs/toolkit,1.1.0,2019-12-01,629465,32,6,

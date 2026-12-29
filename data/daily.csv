@@ -12866,7 +12866,7 @@ date,package,version,unpacked_bytes,file_count,direct_deps,tree_size
 2026-12-28,zustand,5.1.1,112261,52,0,
 2026-12-29,@angular/core,22.3.4,7103219,104,1,
 2026-12-29,@babel/core,8.1.9,172931,18,17,
-2026-12-29,@nestjs/core,12.7.6,966968,424,6,
+2026-12-29,@nestjs/core,12.8.0,989536,426,6,
 2026-12-29,@reduxjs/toolkit,2.17.0,7371085,180,6,
 2026-12-29,@sveltejs/kit,3.7.0,1595958,249,9,
 2026-12-29,@swc/core,1.16.32,138883,14,2,
